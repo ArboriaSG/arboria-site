@@ -1,0 +1,7 @@
+# Original, full-size source files (the site uses the optimised copies in assets/)
+sample photos/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
